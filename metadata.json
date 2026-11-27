@@ -1,0 +1,7 @@
+{
+  "name": "NatsumeIfy",
+  "description": "Natsume-ifies messages sent in chaT.",
+  "creator": "_kamishiro",
+  "entry": "index.js",
+  "version": "1.0.0"
+}
