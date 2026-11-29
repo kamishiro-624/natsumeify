@@ -1,5 +1,5 @@
 # natsumeify
-Natsume-ifies messages sent in chaT. ChatTriggers module for version 1.8.9.
+Natsume-ifies messages sent in chaT. ChatTriggers module with ctjs compatible verSION. If using ChatTriggers (1.8.9), keep the current index.js; otherWISE, delete index.js and rename ctjs-version.js to index.js.
 
 ## How to Download
 1. Download the ChatTriggers mod [here](https://chattriggers.com/)
