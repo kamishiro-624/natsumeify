@@ -63,8 +63,10 @@ let isSending = false;
 let toggled = true;
 
 register("messageSent", (message, event) => {
-    if (!toggled) return;
-    if (isSending || message.startsWith("/")) return;
+    const validPrefix = ["/pc", "/ac", "/gc", "/r", "/msg"]
+
+    if (!toggled || isSending) return;
+    if (message.startsWith("/") && validPrefix.every(prefix => !message.startsWith(prefix))) return;
 
     cancel(event);
 
@@ -82,6 +84,7 @@ const display = new Display();
 const text = `&7NatsumeIfy is currently ${toggled ? '&aON' : '&cOFF'}`
 display.addLine(text);
 display.setRenderLoc((Renderer.screen.getWidth() / 2) - (Renderer.getStringWidth(text) / 2), 300);
+// add a loop or sm to make sure it stays positioned correctly
 
 /*
 register("postGuiRender", (mouseX, mouseY, gui) => {
