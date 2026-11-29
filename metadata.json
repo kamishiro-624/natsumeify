@@ -3,5 +3,5 @@
   "description": "Natsume-ifies messages sent in chaT.",
   "creator": "_kamishiro",
   "entry": "index.js",
-  "version": "1.0.0"
+  "version": "1.0.1"
 }
