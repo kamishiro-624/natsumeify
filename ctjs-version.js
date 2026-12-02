@@ -1,9 +1,14 @@
+// THIS VERSION IS USED FOR CTJS 26.2
+//
+// REPLACE THE EXISTING INDEX.JS AND RENAME THIS FILE TO "INDEX.JS"
+// OR CHANGE ENTRY POINT IN metadata.json
+
 const Hypher = require('./libs/hypher');
 const english = require('./libs/en-us');
 
 const h = new Hypher(english);
 
-ChatLib.chat("&d&l[ NatsumeIfy ] &r&9Currently Natsume-ifying messaGES! Escape normal chat with &7/g&9, or run &7/natsume&9 to toggle the modULE.");
+ChatLib.chat("&d&l[ NatsumeIfy ] &r&9Currently Natsume-ifying mesSAGES! Escape normal chat with &7/g&9, or run &7/natsume&9 to toggle the modULE.");
 
 function natsumeIfy(sentence) {
     if (sentence.includes("/g")) {
