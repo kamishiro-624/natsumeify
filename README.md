@@ -8,6 +8,6 @@ Natsume-ifies messages sent in chaT. ChatTriggers module with ctjs compatible ve
   3a. **MAKE SURE THAT THE EXTRACTED FOLDER CONTAINS ALL THE FILES, NOT ANOTHER FOLDER WITH THE SAME NAME!**
 4. Move the extracted folder into your `.minecraft/config/ChatTriggers/modules` directory.<br>
   4a. You can also access this folder by running `/ct files` in game, then navigating into the `modules` folder.
-5. Rename the file to 'HousingQOL' (**IMPORTANT**)
+5. Rename the file to 'natsumeify' (**IMPORTANT**)
 6. Run `/ct modules` in game and ensure that the downloaded module is present.
 7. Run `/ct refresh` to ensure the module is loaded.
